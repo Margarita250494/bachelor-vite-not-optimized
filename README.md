@@ -1,16 +1,42 @@
-# React + Vite
+# Vite – Not Optimized (Baseline)
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## 🔗 Basierend auf Originalcode
+Dieses Repository basiert auf dem Open-Source-Projekt [Health-Plus](https://github.com/Alkaison/Health-Plus) (MIT License).
 
-Currently, two official plugins are available:
+## Beschreibung
+Dieses Repository enthält die **nicht optimierte Ausgangsversion** einer React-basierten Landingpage, erstellt mit **Vite**.  
+Die Anwendung dient als **Baseline** für die Fallstudie im Rahmen der Bachelorarbeit  
+**„Nachhaltige Frontend-Entwicklung mit React.js“**.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## Zweck im Rahmen der Bachelorarbeit
+Diese Version repräsentiert den **Ausgangszustand ohne nachhaltige Optimierungen**.  
+Sie wird verwendet, um die Auswirkungen späterer Maßnahmen (z. B. Bildkompression, Code-Splitting, React-spezifische Optimierungen) messbar vergleichen zu können.
 
-## React Compiler
+## Technischer Stack
+- React
+- Vite
+- Klassisches CSS
+- Unoptimierte Bildressourcen
+- Keine Code-Splitting- oder Performance-Optimierungen
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Messungen & Ergebnisse
+Die Nachhaltigkeits- und Performance-Messungen wurden mit folgenden Tools durchgeführt:
+- Website Carbon Calculator
+- Ecograder
+- Digital Beacon
+- Chrome DevTools
 
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Messergebnisse
+### Webcarbon
+![Webcarbon Ergebnis](/webcarbon.png)
+### Ecograder
+![Ecograder Ergebnis1](/ecograder1.png)
+![Ecograder Ergebnis2](/ecograder2.png)
+###DigitalBeacon
+![Digital Beacon Ergebnis1](/db1.png)
+![Digital Beacon Ergebnis2](/db2.png)
+### Chrome Dev Tools
+![Chrome Dev Tools HTML](/devhtml.png)
+![Chrome Dev Tools Styles](/devstyles.png)
+![Chrome Dev Tools Images](/devimages.png)
+![Chrome Dev Tools Scripts](/devscripts.png)
